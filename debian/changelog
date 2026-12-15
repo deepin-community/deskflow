@@ -1,3 +1,9 @@
+deskflow (1.26.0+dfsg-3deepin1) unstable; urgency=medium
+
+  * Bump version to 1.26.0+dfsg-3deepin1
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:36:40 +0800
+
 deskflow (1.26.0+dfsg-3) unstable; urgency=medium
 
   * debian/patches/CVE-2026-44296.patch
